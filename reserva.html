@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<title>Reservar Tutoría - Salto Académico</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/estilos.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+	<!-- Iconos de Bootstrap -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+	<script src="js/jquery.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	
+	<style> 
+	.container-fluid {
+		padding: 40px 50px;
+	}
+	.bg-light-peach {
+		background-color: #fce8e0;
+	}
+	.btn-brown {
+		background-color: #b0651e;
+		color: #ffffff;
+		border: none;
+	}
+	.btn-brown:hover {
+		background-color: #8c4e15;
+		color: #ffffff;
+	}
+	.title-cursive {
+		color: #b0651e;
+	}
+	.btn-spaced {
+		margin-top: 15px;
+	}
+	/* Compensación de margen por la barra fija arriba */
+	body {
+		padding-top: 80px;
+	}
+	</style>
+</head>
+<body id="top" class="bg-light-peach">
+
+	<!-- Barra de Navegación -->
+	<header>
+		<nav class="navbar navbar-expand-lg text-uppercase fixed-top menu">
+			<div class="container">
+				<a class="navbar-brand d-flex align-items-center gap-2" href="index.html#top">
+					<img src="./imagenes/MiLogo.jpg" alt="Salto Académico" class="logo-adaptado">
+				</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbarSupportedContent">
+					<ul class="navbar-nav ms-auto">
+						<li class="nav-item mx-0 mx-lg-1">
+							<a class="nav-link py-3 px-0 px-lg-3 rounded" href="index.html#acerca">ACERCA DE</a>
+						</li>
+						<li class="nav-item mx-0 mx-lg-1">
+							<a class="nav-link py-3 px-0 px-lg-3 rounded" href="index.html#funcionamiento">CÓMO FUNCIONA</a>
+						</li>
+						<li class="nav-item mx-0 mx-lg-1">
+							<a class="nav-link py-3 px-0 px-lg-3 rounded" href="index.html#materias">MATERIAS</a>
+						</li>
+						<li class="nav-item mx-0 mx-lg-1">
+							<a class="nav-link py-3 px-0 px-lg-3 rounded" href="index.html#tutoras">TUTORAS</a>
+						</li>
+						<li class="nav-item mx-0 mx-lg-1">
+							<a class="nav-link py-3 px-0 px-lg-3 rounded" href="index.html#contacto">CONTACTO</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</header>
+
+	<!-- Sección Principal de Reservas -->
+	<section class="container-fluid">
+		<h2 class="title-cursive text-center" style="font-size: 38px;">Organiza tu Horario y Reserva Aquí</h2>
+		<p class="text-center">Selecciona la materia, el horario disponible y confirma la reserva de tu sesión personalizada.</p>
+		<br><br>
+		<div class="row">
+			<div class="col-sm-6">
+				<h3>Tabla de calendario</h3>
+				<table class="table table-bordered bg-white" style="background-color: #fff;">
+					<thead>
+						<tr>
+							<th>Lunes</th>
+							<th>Martes</th>
+							<th>Miércoles</th>
+							<th>Jueves</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+						<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+						<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+						<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="col-sm-6">
+				<br><br>
+				<form>
+					<div class="form-group mb-3">
+						<select class="form-control">
+							<option>Selección de Materia</option>
+							<option>Ciencias y Tecnología</option>
+							<option>Lenguaje y Literatura</option>
+							<option>Pre-Cálculo</option>
+						</select>
+					</div>
+					<div class="form-group mb-3">
+						<select class="form-control">
+							<option>Horarios de tutoría</option>
+							<option>Despues de Clases</option>
+							<option>Durante Recreo</option>
+							<option>En club de tareas</option>
+						</select>
+					</div>
+					<div class="form-group mb-3">
+						<input type="text" class="form-control" placeholder="Nombre del Alumno">
+					</div>
+					<button type="button" class="btn btn-brown btn-block btn-spaced w-100">Confirmar Tutoría</button>
+				</form>
+			</div>
+		</div>
+		<br>
+		<div class="text-center">
+			<a href="index.html" class="btn btn-brown btn-spaced">Volver a la Página Principal</a>
+		</div>
+	</section>
+
+	<!-- Pie de Página -->
+	<footer class="container-fluid text-center">
+		<a href="#top" title="Ir al inicio">
+			<span class="bi bi-house-door-fill"></span>
+		</a>
+		<p>Página creada por: <a href="index.html" title="Visite nuestro sitio">www.saltoacademico.com</a></p>
+	</footer>
+
+</body>
+</html>

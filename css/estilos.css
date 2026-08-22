@@ -1,0 +1,156 @@
+body {
+	font-size: 16px;
+	font-family: sans-serif;
+	padding-top: 60px; 
+}
+
+.title-cursive, h1, h2, h3 {
+	font-family: 'Dancing Script', cursive;
+	color: #b0651e;
+	font-weight: 700;
+}
+
+.menu {
+	background-color: #b0651e !important;
+	border: none;
+	box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.menu .navbar-brand img {
+	max-height: 40px;
+}
+.menu .nav-link {
+	color: #ffffff !important;
+	font-weight: bold;
+}
+.menu .nav-link:hover {
+	background-color: #8c4e15;
+	color: #ffffff !important;
+}
+
+/* Encabezado / Jumbotron */
+.jumbotron {
+	background-color: #fce8e0; 
+	color: #333333;
+	padding: 80px 25px 50px 25px;
+} 
+
+.container-fluid {
+	padding: 40px 50px;
+}
+
+.bg-light-peach {
+	background-color: #fce8e0;
+}
+
+/* Botón Naranja Oscuro */
+.btn-brown {
+	background-color: #b0651e;
+	color: #ffffff;
+	border: none;
+	font-size: 16px;
+}
+.btn-brown:hover {
+	background-color: #8c4e15;
+	color: #ffffff;
+}
+
+.btn-spaced {
+	margin-top: 15px;
+}
+
+p {
+	font-size: 17px;
+	line-height: 1.6;
+}
+
+/* Estilos tutores */
+.panel-tutor {
+	border: 2px solid #b0651e;
+	transition: all 0.3s ease-in-out;
+	background-color: #ffffff;
+	border-radius: 8px;
+	overflow: hidden;
+	margin-bottom: 20px;
+}
+.panel-tutor:hover {
+	box-shadow: 0 0 20px rgba(176, 101, 30, 0.6);
+	transform: translateY(-5px);
+}
+.panel-tutor .panel-heading {
+	background-color: #b0651e;
+	color: #ffffff;
+	padding: 15px;
+}
+.panel-tutor .panel-body {
+	padding: 20px;
+}
+.panel-tutor .panel-footer {
+	background-color: #fce8e0;
+	border-top: 1px solid #b0651e;
+	padding: 15px;
+}
+.panel-tutor img {
+	max-width: 150px;
+	height: 150px;
+	object-fit: cover;
+	border-radius: 50%;
+	border: 3px solid #b0651e;
+	margin: 0 auto;
+}
+
+/* Sección de Contacto */
+.contacto-seccion {
+	background-color: #b0651e;
+	color: #ffffff;
+}
+.contacto-seccion p {
+	font-size: 18px;
+}
+.contacto-seccion .bi {
+	margin-right: 10px;
+	font-size: 20px;
+}
+
+.btn-contacto {
+	background-color: #fce8e0;
+	color: #b0651e;
+	font-weight: bold;
+	border: none;
+	font-size: 18px;
+	padding: 10px 25px;
+}
+.btn-contacto:hover {
+	background-color: #f7d2c4;
+	color: #8c4e15;
+}
+
+/* Pie de Página (Footer) */
+footer {
+	background-color: #fce8e0;
+	padding: 30px 15px;
+}
+footer .bi {
+	font-size: 30px;
+	margin-bottom: 10px;
+	color: #b0651e;
+}
+footer a {
+	color: #b0651e;
+	text-decoration: none;
+}
+footer a:hover {
+	color: #8c4e15;
+}
+.navbar-brand img.logo-adaptado {
+    max-height: 50px;
+    width: auto;
+    border-radius: 8px; 
+    background-color: #000; 
+    padding: 3px 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand img.logo-adaptado:hover {
+    transform: scale(1.05);
+}
